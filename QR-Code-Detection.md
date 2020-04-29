@@ -3,7 +3,7 @@ Für die Einbindung des QR-Code Detectors ist sind die drei GameObjecte
 *  **QrCodeDetector**
 *  **SpawnHandler**, 
 zentral wichtig   
-![important_files](uploads/224d3794d2780b63bd39efb6954f14b4/important_files.PNG)
+![important_files](https://github.com/RO-LIP/ARSandboxFramework/blob/master/imgs/important_files.PNG)
 
 ### QrCodeDetector.cs
 Die Aufgabe des QrCodeDetector Objektes, ist wie der Name schon vermuten lässt, das erkennen der einzelnen QR-Codes.
@@ -40,7 +40,7 @@ Wie der Name auch hier vermuten lässt, ist die einzige Aufgabe des **EventManag
 
 ### SpawnHandler.cs
 Um Objekte spawnen zu können, brauchen wir hier die Prefabs. In unserem Beispiel haben wir "Medieval_house" und "tiger" als Prefab eingebunden.
-![spawn_handler](uploads/af38d941bc097fab6f057dd75c669b0a/spawn_handler.PNG)
+![spawn_handler](https://github.com/RO-LIP/ARSandboxFramework/blob/master/imgs/spawn_handler.PNG)
 
 Über den EventManager wird sich dann auf die einzelnen Events "subscribed"
 ```java
