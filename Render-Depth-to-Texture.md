@@ -1,0 +1,1 @@
+Das GameObject "DepthRenderPlane" hat eine depth Material auf das die Tiefeninformationen als Z16 Texture gerendert werden. Das Binding läuft über das RSDevice/Depth Objekt über das die Informationen auf die Texture des Materials gebunden werden.
