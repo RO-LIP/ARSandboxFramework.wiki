@@ -1,6 +1,6 @@
 In der Admin GUI können im laufenden Betrieb mehrere Einstellungen angepasst werden. Das Menü lässt sich mit drücken von ESC ein und ausblenden.  
 Folgende Einstellungen stehen zur Verfügung:  
-![image](uploads/a151abc2b82224eb136317c169cca15c/image.png)
+![image](https://github.com/RO-LIP/ARSandboxFramework/blob/master/imgs/AdminGui.png)
 
 ### Textur Slider
 Mit den Textur Slidern lässt sich einstellen bis zu welcher Höhe welche Textur auf dem Terrain angezeigt wird. Textur 0 ist hier die niedrigste Textur (Sand) und Textur 3 die Höchste (Stein). Das Einstellen der Slider erfordert aktuell etwas Fingerspitzengefühl, da die Werte der Slider aktuell nicht auf korrektheit geprüft werden.
